@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# PyInstaller ビルド生成物
+build/
+dist/
+
+# エディタ / OS 由来のノイズ（将来の混入防止のため事前登録）
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# 環境・秘密情報（現状は存在しないが誤コミット防止）
+.env
+.venv/
+venv/
